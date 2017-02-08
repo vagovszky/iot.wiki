@@ -1,2 +1,0 @@
-# Rozcestník
-* [Hardware](Hardware)
