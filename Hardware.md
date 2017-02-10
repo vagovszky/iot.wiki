@@ -21,14 +21,14 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 * SCLK - **NE** (spi flash)
 * EN - **NE** (není třeba)
 * RST - **ANO** (reset v LOG 0)
-* GPIO16 (WAKE) - PRO SLEEP MODE PROPOJENO S RST, ALE ASI TAKY VYVEDEME **ANO**
+* GPIO16 (WAKE) - PRO SLEEP MODE PROPOJENO S RST **ANO**
 * GPIO5 - **ANO**
 * GPIO4 - **ANO** 
 * GPIO0 (MÓD) - **NE** - URČUJE ZDA BĚŽÍ V MÓDU PROGRAMOVÁNÍ / BĚH
-* GPIO2 - **ANO / NE** STATUS LED ?
+* GPIO2 - **NE** BĚH
 * GPIO14 - **ANO**
 * GPIO12 - **ANO**
-* GPIO13 - **ANO**
+* GPIO13 - **ANO** - STATUS LED (ODPOJITELNÁ)
 * GPIO15 - **NE** (VŽDY V LOG 0)
 * GPIO3 (RX) - **ANO** 
 * GPIO1 (TX) - **ANO**
