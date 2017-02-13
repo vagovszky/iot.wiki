@@ -25,12 +25,14 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 * GPIO5 - **ANO**
 * GPIO4 - **ANO** 
 * GPIO0 (MÓD) - **NE** - URČUJE ZDA BĚŽÍ V MÓDU PROGRAMOVÁNÍ / BĚH
-* GPIO2 - **NE** BĚH
+* GPIO2 - **NE** STATUS LED
 * GPIO14 - **ANO**
 * GPIO12 - **ANO**
-* GPIO13 - **ANO** - STATUS LED (ODPOJITELNÁ)
+* GPIO13 - **ANO**
 * GPIO15 - **NE** (VŽDY V LOG 0)
 * GPIO3 (RX) - **ANO** 
 * GPIO1 (TX) - **ANO**
 
-Otázka je co s GPIO16 a zda udělat z GPIO2 status LED.
+## Schema - rev. 1
+
+![Schema](https://github.com/vagovszky/iot/blob/master/images/hardware/schema.png)
