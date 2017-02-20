@@ -12,7 +12,7 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 
 ### Interní schema ESP12-E (reverseengineering)
 
-![ESP12-E interni schema](https://github.com/vagovszky/iot/blob/master/images/hardware/ESP12E_schema.png)
+![ESP12-E interni schema](https://github.com/vagovszky/iot/blob/master/images/hardware/esp12e_int_schema.png)
 
 ## Piny, které se dají použít - budou vyvedeny
 
@@ -40,3 +40,7 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 ## Schema - rev. 1
 
 ![Schema](https://github.com/vagovszky/iot/blob/master/images/hardware/schema.png)
+
+## Deska plošných spojů - rev. 1
+
+![Deska](https://github.com/vagovszky/iot/blob/master/images/hardware/board.png)
