@@ -10,6 +10,10 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 
 ![ESP12-F pinout](https://github.com/vagovszky/iot/blob/master/images/hardware/esp12_pindef.png)
 
+### Interní schema ESP12-E (reverseengineering)
+
+![ESP12-E interni schema](https://github.com/vagovszky/iot/blob/master/images/hardware/ESP12E_schema.png)
+
 ## Piny, které se dají použít - budou vyvedeny
 
 * ADC0 - **ANO**
