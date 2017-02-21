@@ -44,3 +44,11 @@ Nodemcu vychází z tohoto modulu [ESP12-F](http://www.esp8266.com/wiki/doku.php
 ## Deska plošných spojů - rev. 1
 
 ![Deska](https://github.com/vagovszky/iot/blob/master/images/hardware/board.png)
+
+## Osazovací plánek, rozměry
+
+![Osazovák](https://github.com/vagovszky/iot/blob/master/images/board/osaz.png)
+
+## Seznam součástek
+
+* [Seznam použitých součástek](https://github.com/vagovszky/iot/blob/master/documents/BOM.txt)
