@@ -6,7 +6,7 @@
 
 ![Osazená deska](https://github.com/vagovszky/iot/blob/master/images/fotky/deska-osazena.jpg)
 
-## Hlavni modul - zkompletovaný
+## Hlavni modul
 
 ![Hlavní modul](https://github.com/vagovszky/iot/blob/master/images/fotky/modul-otevreny.jpg)
 
